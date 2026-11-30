@@ -1,3 +1,5 @@
+# Seminar I
+
 ## Student Information
 
 - Name: 青騰璿
@@ -5,24 +7,11 @@
 - Department: 資訊工程系
 - Class: 碩資工一甲
 
-### [Seminar-I-Report-Section](./Seminar%20I%20Report%20Section.md)
+## 書報論紀錄
 
-- Date 日期：2026/09/15
-- Speaker 講者：王大進教授
-- Title 題目：網路診斷與容錯
-
-### [Seminar II Report Section](./Seminar%20II%20Report%20Section.md)
-
-- Date 日期：2026/09/22
-- Speaker 講者：彭徐鈞教授
-- Title 題目：人工智慧於醫學訊號診斷與預後評估
-
-### [Seminar III Report Section](./Seminar%20III%20Report%20Section.md)
-- Date 日期：2026/09/29
-- Speaker 講者：蕭育仁
-- Title 題目：微型氣體感測器產品設計開發
-
-### [Seminar IV Report Section](./Seminar%20IV%20Report%20Section.md)
-- Date 日期：2026/10/13
-- Speaker 講者：卓世明
-- Title 題目：AI果園防猴系統
+| 編號 | 日期 | 講者 | 演講題目 | 筆記 | 完整報告 |
+| :---: | :---: | :--- | :--- | :---: | :---: |
+| I | 2026/09/15 | 王大進教授 | 網路診斷與容錯 | [筆記](./Seminar-I/筆記-01.pdf) | — |
+| II | 2026/09/22 | 彭徐鈞教授 | 人工智慧於醫學訊號診斷與預後評估 | [筆記](./Seminar-II/筆記-02.pdf) | — |
+| III | 2026/09/29 | 蕭育仁 | 微型氣體感測器產品設計開發 | [筆記](./Seminar-III/筆記-03.pdf) | — |
+| IV | 2026/10/13 | 卓世明 | AI果園防猴系統 | [筆記](./Seminar-IV/筆記-04.pdf) | — |
